@@ -1,0 +1,1 @@
+// Gallery functionality will be added in Stage 2: JSON Fetch, filters, favorites, and modal dialog.

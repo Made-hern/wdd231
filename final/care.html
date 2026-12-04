@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Madelin Hernández">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles/base.css">
+<link rel="stylesheet" href="styles/large.css">
+<script src="scripts/main.js" defer></script>
+<meta name="description" content="Learn simple nail preparation, manicure maintenance, and aftercare habits.">
+<meta property="og:title" content="Nail Care | Nail Studio Inspiration">
+<meta property="og:description" content="Learn simple nail preparation, manicure maintenance, and aftercare habits.">
+<meta property="og:type" content="website">
+<title>Nail Care | Nail Studio Inspiration</title>
+
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="index.html" aria-label="Nail Studio Inspiration home"><span class="brand-mark">NS</span><span class="brand-name">Nail Studio <em>Inspiration</em></span></a>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+<nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a href="index.html" >Home</a><a href="gallery.html" >Gallery</a><a href="care.html" aria-current="page">Nail Care</a></nav>
+</header>
+<main><div class="page-main">
+<section class="page-heading"><p class="eyebrow">Care for the details</p><h1>Good habits, <span>healthy nails.</span></h1><p>Small, consistent habits can help you care for your natural nails and enjoy your manicure.</p></section>
+<section class="care-layout">
+<article class="care-card care-card-feature"><span class="care-index">01</span><h2>Keep your cuticles moisturized</h2><p>Apply cuticle oil regularly and use hand cream to help keep the skin around your nails comfortable.</p></article>
+<article class="care-card"><span class="care-index">02</span><h2>Be gentle with your nails</h2><p>Avoid using your nails as tools. Handle daily tasks carefully to reduce unnecessary stress on them.</p></article>
+<article class="care-card"><span class="care-index">03</span><h2>Do not peel product off</h2><p>Picking or peeling polish and enhancements can damage the natural nail surface. Choose proper removal.</p></article>
+<article class="care-card"><span class="care-index">04</span><h2>Give your nails attention</h2><p>Notice changes in color, texture, or comfort. If you have concerns, ask a qualified health professional.</p></article>
+</section>
+<section class="contact-section"><div class="contact-copy"><p class="eyebrow">Have a question?</p><h2>Let's talk nail care.</h2><p>Send a question about the information on this site. This educational project does not provide medical advice.</p></div>
+<form class="contact-form" action="form-action.html" method="get">
+<label for="visitor-name">Your name</label><input id="visitor-name" name="name" type="text" autocomplete="name" required minlength="2">
+<label for="visitor-email">Email address</label><input id="visitor-email" name="email" type="email" autocomplete="email" required>
+<label for="visitor-topic">Question topic</label><select id="visitor-topic" name="topic" required><option value="">Choose a topic</option><option value="Natural nail care">Natural nail care</option><option value="Manicure maintenance">Manicure maintenance</option><option value="Nail design">Nail design</option></select>
+<label for="visitor-message">Your question</label><textarea id="visitor-message" name="message" rows="4" required minlength="10"></textarea><button class="button button-dark" type="submit">Send question</button>
+</form></section></div></main>
+<footer class="site-footer">
+<a class="footer-brand" href="index.html">Nail Studio Inspiration</a>
+<p>Ideas, techniques, and care for your next manicure.</p>
+<div class="footer-links"><a href="index.html">Home</a><a href="gallery.html">Gallery</a><a href="care.html">Nail Care</a><a href="attributions.html">Attributions</a></div>
+<p class="copyright">&copy; <span id="current-year"></span> Nail Studio Inspiration · WDD 231</p>
+</footer>
+</body>
+</html>
