@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
 :root{--corinto:#7A342E;--gold:#D8B36A;--cream:#F7F3EA;--charcoal:#292522;--white:#FFFFFF;--beige:#DED5C7;--rose:#E9D5D0;--heading-font:'Playfair Display',Georgia,serif;--body-font:'Montserrat',Arial,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
