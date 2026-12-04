@@ -1,0 +1,51 @@
+
+[
+  {
+    "id": "design-01",
+    "title": "Classic French",
+    "category": "French",
+    "description": "A timeless French manicure with a soft pink base and clean white tips.",
+    "image": "images/french-nails.jpg",
+    "tags": ["Classic", "Elegant", "Short nails"]
+  },
+  {
+    "id": "design-02",
+    "title": "Minimal Nude",
+    "category": "Minimalist",
+    "description": "A simple nude manicure for a clean and natural look.",
+    "image": "images/nude-nails.jpg",
+    "tags": ["Nude", "Simple", "Everyday"]
+  },
+  {
+    "id": "design-03",
+    "title": "Floral Details",
+    "category": "Floral",
+    "description": "Delicate floral details that add a romantic touch to your manicure.",
+    "image": "images/floral-nails.jpg",
+    "tags": ["Flowers", "Romantic", "Details"]
+  },
+  {
+    "id": "design-04",
+    "title": "Bold Red",
+    "category": "Bold",
+    "description": "A confident red manicure that makes a statement.",
+    "image": "images/red-nails.jpg",
+    "tags": ["Red", "Statement", "Glossy"]
+  },
+  {
+    "id": "design-05",
+    "title": "Golden Glam",
+    "category": "Bold",
+    "description": "A glamorous manicure with golden accents and elegant details.",
+    "image": "images/gold-nails.jpg",
+    "tags": ["Gold", "Glam", "Special occasion"]
+  },
+  {
+    "id": "design-06",
+    "title": "Holiday Sparkle",
+    "category": "Seasonal",
+    "description": "A festive manicure with sparkling details for special celebrations.",
+    "image": "images/holiday-nails.jpg",
+    "tags": ["Festive", "Glitter", "Seasonal"]
+  }
+]
